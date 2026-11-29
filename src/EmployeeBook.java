@@ -1,3 +1,5 @@
+package homework;
+
 public class EmployeeBook {
     private final Employee[] employees = new Employee[10];
 
@@ -77,6 +79,7 @@ public class EmployeeBook {
         System.out.println("Сотрудник не найден");
     }
 
+    @SuppressWarnings("ConditionalBreakInInfiniteLoop")
     public void findFirstNWithSalaryLess(int wage, int employeeNumber) {
         System.out.println("Первые " + employeeNumber +
                 " сотрудников с зарплатой меньше " + wage + ":");
