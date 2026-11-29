@@ -1,3 +1,5 @@
+package homework;
+
 public class Main {
     public static void main(String[] args) {
         EmployeeBook book = new EmployeeBook();
@@ -16,12 +18,19 @@ public class Main {
 
         // === Добавление 11 сотрудников ===
         System.out.println("\n=== Добавление сотрудников ===");
+        Employee first = null;
         for (int i = 1; i <= 11; i++) {
             Employee emp = new Employee("Сотрудник " + i, (i % 5) + 1, 50 + i * 10);
             boolean added = book.addEmployee(emp);
             System.out.println("Добавление сотрудника " + i +
                     " (id=" + emp.getId() + "): " + added);
+            if (first == null) first = emp;
         }
+
+        // === Демонстрация setDepartment ===
+        System.out.println("\n=== Изменение отдела через setDepartment ===");
+        first.setDepartment(5);
+        System.out.println("Новый отдел у " + first.getFullName() + ": " + first.getDepartment());
 
         // === Проверка после добавления ===
         System.out.println("\n=== После добавления ===");

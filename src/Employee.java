@@ -1,10 +1,12 @@
+package homework;
+
 import java.util.Objects;
 
 public class Employee {
     private static int counter = 1;
 
     private final int id;
-    private String fullName;
+    private final String fullName;
     private int department;
     private int salary;
 
